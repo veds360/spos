@@ -1,0 +1,3 @@
+KPDTAB Table
+0	E=&AREG
+1	O=&DREG

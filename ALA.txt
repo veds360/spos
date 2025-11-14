@@ -1,0 +1,13 @@
+ALA Tables:
+
+ALA #1:
+Index	Parameter	Default
+1	&O	-
+2	&N	-
+3	&E	&AREG
+
+ALA #2:
+Index	Parameter	Default
+1	&T	-
+2	&W	-
+3	&O	&DREG

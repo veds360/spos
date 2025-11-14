@@ -1,0 +1,11 @@
+Index	Definition
+1	ONE &O, &N, &E=&AREG
+2	MOVER &E, &O
+3	ADD &E, &N
+4	MOVEM &E, &O
+5	MEND
+6	TWO &T, &W, &O=&DREG
+7	MOVER &O, &T
+8	ADD &O, &W
+9	MOVEM &O, &T
+10	MEND

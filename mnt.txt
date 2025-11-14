@@ -1,0 +1,4 @@
+MNT Table
+Macro	MDT_Index	KPDT_Index	#PP	#KP
+ONE	0	0	2	1
+TWO	4	1	2	1
